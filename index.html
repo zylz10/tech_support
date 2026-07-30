@@ -185,6 +185,140 @@
       font-size: 14px
     }
 
+    .buddy-support {
+      --buddy-ink: #173553;
+      --buddy-muted: #607487;
+      --buddy-primary: #087f8c;
+      --buddy-soft: #eafafa;
+      max-width: 860px;
+      margin: 0 auto;
+      color: var(--buddy-ink)
+    }
+
+    .buddy-support * {
+      box-sizing: border-box
+    }
+
+    .buddy-support-hero {
+      position: relative;
+      overflow: hidden;
+      padding: 48px 42px;
+      border-radius: 28px;
+      background: linear-gradient(135deg, #087f8c 0%, #14b8a6 58%, #67e8f9 120%);
+      color: #fff;
+      box-shadow: 0 18px 50px rgba(8, 127, 140, .2)
+    }
+
+    .buddy-support-hero:after {
+      content: "✚";
+      position: absolute;
+      right: 30px;
+      top: 8px;
+      font-size: 108px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, .14)
+    }
+
+    .buddy-support-hero h1 {
+      position: relative;
+      margin: 0 0 8px;
+      font-size: 38px;
+      line-height: 1.25
+    }
+
+    .buddy-support-hero p {
+      position: relative;
+      margin: 0;
+      color: rgba(255, 255, 255, .84)
+    }
+
+    .buddy-support-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 22px
+    }
+
+    .buddy-support-card {
+      padding: 26px;
+      border: 1px solid #dceff0;
+      border-radius: 20px;
+      background: #fff;
+      box-shadow: 0 10px 30px rgba(23, 53, 83, .06)
+    }
+
+    .buddy-support-card.wide {
+      grid-column: 1 / -1
+    }
+
+    .buddy-support-card h2 {
+      margin: 0 0 10px;
+      font-size: 21px;
+      color: #086b76
+    }
+
+    .buddy-support-card h3 {
+      margin: 22px 0 6px;
+      font-size: 17px;
+      color: #294d65
+    }
+
+    .buddy-support-card p,
+    .buddy-support-card li {
+      color: #4c6577
+    }
+
+    .buddy-support-card p {
+      margin: 7px 0
+    }
+
+    .buddy-support-card ul,
+    .buddy-support-card ol {
+      margin: 10px 0 0;
+      padding-left: 22px
+    }
+
+    .buddy-contact {
+      display: inline-flex;
+      margin-top: 12px;
+      padding: 11px 16px;
+      border-radius: 999px;
+      background: var(--buddy-soft);
+      color: #086b76;
+      font-weight: 700
+    }
+
+    .buddy-alert {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: #fff5f2;
+      border-left: 4px solid #ff6b5e;
+      color: #7f312d
+    }
+
+    .buddy-support-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px
+    }
+
+    .buddy-support-links a {
+      padding: 9px 13px;
+      border-radius: 999px;
+      background: var(--buddy-soft);
+      color: #086b76;
+      font-weight: 650
+    }
+
+    .buddy-support-footer {
+      margin-top: 26px;
+      text-align: center;
+      color: var(--buddy-muted);
+      font-size: 14px
+    }
+
     @media (max-width: 680px) {
       body {
         padding: 20px 14px
@@ -210,12 +344,38 @@
       .star-support-card.wide {
         grid-column: auto
       }
+
+      .buddy-support-hero {
+        padding: 36px 24px
+      }
+
+      .buddy-support-hero h1 {
+        font-size: 31px
+      }
+
+      .buddy-support-hero:after {
+        right: 8px;
+        font-size: 80px
+      }
+
+      .buddy-support-grid {
+        grid-template-columns: 1fr
+      }
+
+      .buddy-support-card.wide {
+        grid-column: auto
+      }
     }
   </style>
   <script>
     window.addEventListener('DOMContentLoaded', () => {
       const params = new URLSearchParams(window.location.search);
-      const id = params.get('id') || '1';
+      const requestedId = params.get('id');
+      if (requestedId === '4') {
+        window.location.replace(new URL('./allergy-buddy/', window.location.href).href);
+        return;
+      }
+      const id = requestedId || '1';
       const template = document.getElementById(`model-${id}`) || document.getElementById('model-1');
       const app = document.getElementById('app');
 
@@ -525,6 +685,7 @@
       <footer class="star-support-footer">© 2026 星宠任务岛 · Star Pet Task Island</footer>
     </main>
   </template>
+
 </body>
 
 </html>

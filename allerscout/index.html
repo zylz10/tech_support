@@ -52,8 +52,8 @@
 
     <article>
       <h2>应用用途 / App Purpose</h2>
-      <p>小敏守护帮助家长和照护者管理孩子过敏档案、扫描食品配料标签、记录疑似反应、管理药物有效期并生成安全卡。</p>
-      <p>AllerScout helps parents and caregivers manage allergy profiles, scan food ingredient labels, record suspected reactions, track medication expiry dates, and create safety cards.</p>
+      <p>小敏守护帮助家长和照护者整理孩子过敏档案、将可见食品标签文字与档案关注词进行比较、记录观察到的反应情况、管理药物有效期并生成过敏信息卡。</p>
+      <p>AllerScout helps parents and caregivers organize allergy profiles, compare visible food-label text with watched profile terms, record observed reactions, track medication expiry dates, and create allergy information cards.</p>
       <div class="alert">本应用不提供医学诊断，也不能保证食品绝对安全。请核对原始包装并遵循医生方案；紧急情况下请立即联系当地急救服务。<br>The App does not diagnose medical conditions or guarantee that food is safe. Check the original package, follow the clinician-provided plan, and contact local emergency services immediately in an emergency.</div>
     </article>
 
@@ -65,7 +65,7 @@
         <li>确保配料表和过敏原提示区域完整入镜，光线均匀且没有反光。</li>
         <li>保持手机稳定，让文字清晰、尽量正对镜头。</li>
         <li>识别后逐行核对并修正文字，再确认标签完整性。</li>
-        <li>选择与包装对应的食品标签地区。界面语言不会自动改变标签规则。</li>
+        <li>选择与包装对应的标签参考地区。界面语言不会自动改变参考词表。</li>
       </ol>
       <p>Keep the entire ingredient and allergen-warning area visible, avoid glare, hold the phone steady, review and correct recognized text, confirm label completeness, and select the region that matches the package.</p>
 
@@ -73,21 +73,21 @@
       <p>前往 iOS“设置”→“小敏守护 / AllerScout”并开启相机权限。也可以使用系统照片选择器或手动输入配料文字。若设备不支持实时扫描，应用会提供拍照方式。</p>
       <p>Open iOS Settings, select AllerScout, and enable Camera access. You can also use the system photo picker or enter ingredient text manually.</p>
 
-      <h3>为什么结果显示“无法判断”？ / Why does the result say “Unable to Determine”?</h3>
-      <p>常见原因包括标签不完整、图像模糊、文字识别置信度不足、配料用语存在歧义，或当前地区规则无法明确判断。请重新拍摄、核对原文，并在需要时联系生产商或专业医务人员。</p>
-      <p>This can happen when the label is incomplete or blurry, recognition confidence is low, wording is ambiguous, or the selected regional rules cannot reach a clear result.</p>
+      <h3>为什么结果显示“可见文字不足”？ / Why does the result say “Insufficient Visible Text”?</h3>
+      <p>常见原因包括标签未完整入镜、图像模糊、文字识别置信度不足或可读文字过少。请重新拍摄并逐行核对原文，也可以手动输入标签文字。</p>
+      <p>This can happen when the complete label is not in frame, the image is blurry, recognition confidence is low, or too little readable text is visible. Retake the image and review every line, or enter the visible label text manually.</p>
 
       <h3>为什么没有药物到期提醒？ / Why did I not receive a medication reminder?</h3>
       <p>请确认该药物已开启提醒且填写了有效期，然后在 iOS“设置”→“通知”中允许小敏守护发送通知。提醒仅用于检查或更换药物，不是用药或剂量建议。</p>
       <p>Confirm that the medication has an expiry date and reminders are enabled, then allow notifications for AllerScout in iOS Settings.</p>
 
-      <h3>如何同步到其他 Apple 设备？ / How do I sync across Apple devices?</h3>
-      <p>请在各设备登录同一 Apple 账户、开启 iCloud Drive，并允许小敏守护使用 iCloud。打开应用的“设置”查看同步状态，必要时点击重新同步。</p>
-      <p>Sign in to the same Apple Account on each device, enable iCloud Drive, and allow AllerScout to use iCloud. Check sync status in the App’s Settings and tap Sync Again if needed.</p>
+      <h3>如何把数据移到另一台设备？ / How do I move data to another device?</h3>
+      <p>当前版本不使用云同步。请在旧设备的“设置”→“数据与隐私”中导出备份，妥善保管导出文件，然后在新设备上选择“从备份恢复”。备份可能包含敏感健康信息，请只使用您信任的传输方式。</p>
+      <p>The current version does not use cloud sync. In Settings → Data &amp; Privacy on the old device, export a backup, protect the exported file, and then choose Restore from Backup on the new device. A backup may contain sensitive health information, so use only a transfer method you trust.</p>
 
       <h3>如何导出或删除数据？ / How do I export or delete data?</h3>
-      <p>在应用“设置”的“数据”区域可以导出数据副本或选择“删除全部数据”。删除应用只会移除当前设备的本地数据，不一定同时删除 iCloud 中仍保留的数据。</p>
-      <p>In Settings → Data, export a copy or choose Delete All Data. Deleting the App removes local data from the device but may not delete data that remains in iCloud.</p>
+      <p>在应用“设置”的“数据与隐私”区域可以导出备份、从备份恢复，或选择“删除全部数据”。删除应用会删除当前设备上的 App 数据，重新安装不会自动恢复。已导出或分享的文件需要另行删除。</p>
+      <p>In Settings → Data &amp; Privacy, export or restore a backup, or choose Delete All Data. Deleting the App removes its data from the current device, and reinstalling does not automatically restore it. Files you already exported or shared must be deleted separately.</p>
 
       <h3>如何分享安全卡？ / How do I share a safety card?</h3>
       <p>在“安全卡”页面选择分享内容，可生成图片或 PDF。分享文件可能包含敏感健康信息，请仅发送给可信任的照护者。</p>
@@ -96,8 +96,8 @@
 
     <article class="wide">
       <h2>支持范围 / Support Scope</h2>
-      <p>我们可以协助排查应用崩溃、相机与 OCR、数据导出、通知、小组件和 iCloud 同步等技术问题。我们无法提供个体化诊断、过敏原确认、药物剂量或紧急处置建议。医疗问题请咨询有资质的专业人员。</p>
-      <p>We can help troubleshoot crashes, camera and OCR behavior, data export, notifications, widgets, and iCloud sync. We cannot provide an individual diagnosis, confirm allergens, recommend dosage, or give emergency-treatment advice.</p>
+      <p>我们可以协助排查应用崩溃、相机与 OCR、本机数据导出与恢复以及本地通知等技术问题。我们无法提供个体化诊断、过敏原确认、药物剂量、法规合规判断或紧急处置建议。医疗问题请咨询有资质的专业人员。</p>
+      <p>We can help troubleshoot crashes, camera and OCR behavior, on-device data export and restore, and local notifications. We cannot provide an individual diagnosis, confirm allergens, recommend dosage, determine regulatory compliance, or give emergency-treatment advice.</p>
     </article>
   </section>
 
